@@ -13,7 +13,7 @@ version = "1.0.0"
 val mainClass = "hello_cinnamon.Main"
 
 //dependencies
-val cinnamonVersion = "0.5.6"
+val cinnamonVersion = "0.5.7"
 
 val lwjglModules = arrayOf(
     "lwjgl",

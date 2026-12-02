@@ -21,6 +21,9 @@ public class HelloWorld extends WorldClient {
         //basic world loading (world floor)
         super.levelLoad();
 
+        //move player to center
+        this.playerEntity.setPos(0, 1, 0);
+
         //reset the score
         this.score = 0;
 

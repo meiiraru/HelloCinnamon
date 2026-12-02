@@ -6,7 +6,7 @@ import cinnamon.gui.screens.SettingsScreen;
 import cinnamon.gui.widgets.WidgetList;
 import cinnamon.gui.widgets.types.Button;
 import cinnamon.gui.widgets.types.Label;
-import cinnamon.render.MatrixStack;
+import cinnamon.math.MatrixStack;
 import cinnamon.render.batch.VertexConsumer;
 import cinnamon.text.HoverEvent;
 import cinnamon.text.Style;
